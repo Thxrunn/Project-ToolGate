@@ -1,4 +1,4 @@
-# Agent Firewall
+# Project ToolGate
 
 AI agents can read files, delete them and send data over the internet. That gets risky when a document or web page contains hidden instructions and the agent follows them.
 
