@@ -1,0 +1,6 @@
+{
+  "tools": {"read_file": "read", "write_file": "write", "delete_file": "delete",
+            "fetch_url": "fetch", "send_data": "send"},
+  "allowed_hosts": ["docs.python.org", "api.example.com"],
+  "sensitive_files": [".env", ".env.*", "*.pem", "*.key", "*secret*", "*credential*", ".ssh"]
+}
